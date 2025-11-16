@@ -1,3 +1,70 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "user-avatar-1",
+      "description": "User avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1599566147214-ce487862ea4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwZXJzb24lMjBmYWNlfGVufDB8fHx8MTc2MzE5OTY1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person face"
+    },
+    {
+      "id": "course-thumb-js",
+      "description": "JavaScript course thumbnail",
+      "imageUrl": "https://images.unsplash.com/photo-1610466896927-699424f3c86d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjb2RlJTIwYWJzdHJhY3R8ZW58MHx8fHwxNzYzMjM2NjA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "code abstract"
+    },
+    {
+      "id": "course-thumb-python",
+      "description": "Python course thumbnail",
+      "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkYXRhJTIwc2NpZW5jZXxlbnwwfHx8fDE3NjMyODQ5Mjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data science"
+    },
+    {
+      "id": "course-thumb-react",
+      "description": "React course thumbnail",
+      "imageUrl": "https://images.unsplash.com/photo-1746016168296-f2ecff6ebbc0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0ZWNobm9sb2d5JTIwaW50ZXJmYWNlfGVufDB8fHx8MTc2MzI4NTc3NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "technology interface"
+    },
+    {
+      "id": "course-thumb-ux",
+      "description": "UX Design course thumbnail",
+      "imageUrl": "https://images.unsplash.com/photo-1597534458220-9fb4969f2df5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkZXNpZ24lMjB3aXJlZnJhbWV8ZW58MHx8fHwxNzYzMjUyMjU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "design wireframe"
+    },
+    {
+      "id": "course-thumb-data",
+      "description": "Data Science course thumbnail",
+      "imageUrl": "https://images.unsplash.com/photo-1543286386-2e659306cd6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjaGFydCUyMGdyYXBofGVufDB8fHx8MTc2MzI2NzgyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chart graph"
+    },
+    {
+      "id": "course-thumb-ai",
+      "description": "AI course thumbnail",
+      "imageUrl": "https://images.unsplash.com/photo-1694006757902-c3a13ee6c4ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyb2JvdCUyMGJyYWlufGVufDB8fHx8MTc2MzI4NjUzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "robot brain"
+    },
+    {
+      "id": "badge-first-steps",
+      "description": "First Steps badge",
+      "imageUrl": "https://images.unsplash.com/photo-1759688983881-0742f416a4b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxicm9uemUlMjBtZWRhbHxlbnwwfHx8fDE3NjMyODY1Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bronze medal"
+    },
+    {
+      "id": "badge-quick-learner",
+      "description": "Quick Learner badge",
+      "imageUrl": "https://images.unsplash.com/photo-1667406556079-3f64ce676979?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzaWx2ZXIlMjBtZWRhbHxlbnwwfHx8fDE3NjMyMjU1Mjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silver medal"
+    },
+    {
+      "id": "badge-mastery",
+      "description": "Mastery badge",
+      "imageUrl": "https://images.unsplash.com/photo-1528802704307-fb7d0f29ad0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxnb2xkJTIwbWVkYWx8ZW58MHx8fHwxNzYzMjI1NTI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gold medal"
+    },
+    {
+      "id": "lesson-video-placeholder",
+      "description": "Lesson video placeholder",
+      "imageUrl": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcmVzZW50YXRpb24lMjBzY3JlZW58ZW58MHx8fHwxNzYzMjM3Mzc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "presentation screen"
+    }
+  ]
 }
